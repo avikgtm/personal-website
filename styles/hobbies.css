@@ -1,0 +1,154 @@
+:root {
+    background: #3C3744;
+}
+
+.commissioner {
+    font-family: "Commissioner", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-variation-settings:
+      "slnt" 0,
+      "FLAR" 0,
+      "VOLM" 0;
+}
+
+.gloria-hallelujah-regular {
+    font-family: "Gloria Hallelujah", cursive;
+    font-weight: normal;
+    font-style: normal;
+}
+
+html {
+    color: #FFF;
+    font-family: Commissioner;
+    font-style: normal;
+    line-height: normal;
+}
+
+.brand {
+    color: #FFF;
+    font-family: "Gloria Hallelujah";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+a:link,
+a:visited {
+    color: #FFF;
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+h3 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+p, li {
+    color: #FFF;
+    font-family: Commissioner;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-block: 0px;
+}
+
+header {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 28px 24px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.nav-list{
+    list-style: none;
+    display: flex;
+    font-size: 24px;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list a:hover {
+    font-weight: 700;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 2;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 385px 662px;
+    gap: 30px;
+    justify-self: center;
+    margin-top: 66px;
+}
+
+.hero {
+    width: 385px;
+    height: 618px;
+    flex-shrink: 0;
+    border-radius: 69px;
+    background: #564B68;
+}
+
+.hero * {
+    margin-left: 49px;
+    margin-right: 46px;
+    max-width: 464px;
+}
+
+.hero p + ul {
+    margin-top: 0;
+}
+
+.genre { 
+    display: flex; 
+    flex-direction: row; 
+    max-width: 662px;
+    background-position-x: 530px;
+    align-items: center;
+} 
+
+.genre ul { 
+    display: grid;
+    grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
+    column-gap: 2rem;
+    align-items: start;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.genre h3 {
+    width: 149px;
+    text-align: center;
+    padding: 0px;
+}
+
+img {
+    width: 139px;
+    height: 139px;
+}
+
+figure {
+    text-align: center;
+}
+
+figcaption {
+    max-width: 201px;
+    white-space: nowrap;
+}
+

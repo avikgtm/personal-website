@@ -1,0 +1,162 @@
+:root {
+    background: #3C3744;
+}
+
+.commissioner {
+    font-family: "Commissioner", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-variation-settings:
+      "slnt" 0,
+      "FLAR" 0,
+      "VOLM" 0;
+}
+
+.gloria-hallelujah-regular {
+    font-family: "Gloria Hallelujah", cursive;
+    font-weight: normal;
+    font-style: normal;
+}
+
+html {
+    color: #FFF;
+    font-family: Commissioner;
+    font-style: normal;
+    line-height: normal;
+}
+
+.brand {
+    color: #FFF;
+    font-family: "Gloria Hallelujah";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+a:link,
+a:visited {
+    color: #FFF;
+    text-decoration: none;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+p {
+    color: #FFF;
+    font-family: Commissioner;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+header {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 28px 24px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.nav-list{
+    list-style: none;
+    display: flex;
+    font-size: 24px;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list a:hover {
+    font-weight: 700;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 2;
+}
+
+.amzp {
+    max-width: 1114px;
+    margin-top: 66px;
+    justify-self: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 55px;
+}
+
+.amzp-left {
+    width: 621px;
+    height: 356px;
+    flex-shrink: 0;
+    border-radius: 69px;
+    background: #564B68;
+    display: flex;
+    flex-direction: column;
+}
+
+.amzp-left h1 {
+    margin-top: 33px;
+    margin-bottom: 0px;
+    margin-left: 49px;
+}
+
+.amzp-left p {
+    justify-content: flex-end;
+    width: 545px;
+    flex-shrink: 0;
+    margin-left: 49px;
+    margin-bottom: 74px;
+}
+
+.amzp-image,
+.imagical-image {
+    width: 438px;
+    height: 274px;
+    flex-shrink: 0;
+    aspect-ratio: 219/137;
+    border-radius: 11px;
+}
+
+.imagical {
+    max-width: 1114px;
+    margin-top: 48px;
+    justify-self: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 55px;
+    padding-bottom: 50px;
+}
+
+.imagical-right {
+    width: 621px;
+    height: 429px;
+    flex-shrink: 0;
+    border-radius: 69px;
+    background: #564B68;
+    display: flex;
+    flex-direction: column;
+}
+
+.imagical-right h1 {
+    margin-top: 30px;
+    margin-bottom: 0px;
+    margin-left: 49px;
+}
+
+.imagical-right p {
+    justify-content: flex-end;
+    width: 545px;
+    height: 256px;
+    flex-shrink: 0;
+    margin-left: 49px;
+    margin-bottom: 60px;
+}

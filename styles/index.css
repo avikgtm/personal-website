@@ -1,0 +1,168 @@
+:root {
+    background: #3C3744;
+}
+
+.commissioner {
+    font-family: "Commissioner", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-variation-settings:
+      "slnt" 0,
+      "FLAR" 0,
+      "VOLM" 0;
+}
+
+.gloria-hallelujah-regular {
+    font-family: "Gloria Hallelujah", cursive;
+    font-weight: normal;
+    font-style: normal;
+  }
+  
+
+html {
+    color: #FFF;
+    font-family: Commissioner;
+    font-style: normal;
+    line-height: normal;
+}
+
+a:link,
+a:visited {
+    color: #FFF;
+    text-decoration: none;
+}
+
+h1, 
+.intro-label {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.brand {
+    color: #FFF;
+    font-family: "Gloria Hallelujah";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.contact-list dt {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.contact-list dd {
+    text-align: right;
+    font-size: 24px;
+    font-weight: 400;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-skip-ink: all;
+    text-decoration-thickness: 1%;
+    text-underline-offset: 2.5%;
+    text-underline-position: from-font;
+}
+
+p {
+    font-size: 32px;
+    font-weight: 400;
+}
+
+header {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 28px 24px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.nav-list{
+    list-style: none;
+    display: flex;
+    font-size: 24px;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list a:hover {
+    font-weight: 700;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-thickness: 2;
+}
+
+main {
+    max-width: 1010px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.hero{
+    display: grid;
+    grid-template-columns: 481px 313px;
+    gap: 216px;
+    align-items: center;
+}
+
+.hero-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-left h1 {
+    margin-bottom: 0px;
+}
+
+.contact-row {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding-bottom: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.intro-form {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+.intro-form input {
+    width: auto;
+    min-width: 100px;
+    max-width: 700px;
+    height: 72px;
+    padding: 0 24px;
+    border-radius: 20px;
+    background: #564B68;
+    color: #FFF;
+    border: none;
+    box-shadow: none;
+    outline: none;
+    font-size: 28px;
+    line-height: 1;
+    font-family: Commissioner;
+}
+
+.clear-btn {
+    display: none;
+    border: none;
+    background: #564B68;
+    color: #FFF;
+    font-size: 24px;
+    line-height: 1;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.clear-btn:hover {
+    filter: brightness(1.15);
+}
